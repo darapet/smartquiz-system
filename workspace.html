@@ -1,1 +1,102 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Workspace Dashboard — DaraQuiz AI</title><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/daraquiz-feature-dashboard.css"></head><body class="dq-feature-page"><aside class="dq-feature-sidebar"><a class="dq-feature-brand" href="index.html"><span class="dq-feature-avatar">D</span><span><strong>DaraQuiz AI</strong><small>LEARN • PRACTISE • EXCEL</small></span></a><nav class="dq-feature-nav"><a href="index.html">⌂ &nbsp; Overview</a><a href="quiz-dashboard.html">▤ &nbsp; Quiz &amp; Practice</a><a href="studyhub-dashboard.html" >▣ &nbsp; StudyHub</a><a href="workspace.html" aria-current="page">✦ &nbsp; Workspace</a><a href="multiplayer-dashboard.html">♟ &nbsp; Multiplayer</a><a href="challenge-dashboard.html">⚡ &nbsp; Challenge</a><a href="library.html">▥ &nbsp; Library</a><a href="my-activity.html">◷ &nbsp; My Activity</a></nav></aside><div class="dq-feature-main"><header class="dq-feature-topbar"><label class="dq-feature-search">⌕ <input placeholder="Search workspace dashboard…"></label><div class="dq-feature-top-actions"><a class="dq-feature-button" href="index.html">Home</a></div></header><main class="dq-feature-content"><section class="dq-feature-heading"><span class="dq-feature-heading-icon">✦</span><div><h1>Workspace Dashboard</h1><p>One workspace for your AI creation tools and saved work.</p></div><div class="dq-feature-heading-actions"><a class="dq-feature-button primary" href="studio.html">Open Workspace Tool</a></div></section><section class="dq-feature-stats"><article class="dq-feature-stat"><span class="dq-feature-stat-icon">▣</span><div><strong>${cards.length}</strong><span>Features</span></div></article><article class="dq-feature-stat"><span class="dq-feature-stat-icon">◷</span><div><strong>Available in each tool</strong><span>Activity history</span></div></article><article class="dq-feature-stat"><span class="dq-feature-stat-icon">✓</span><div><strong>From your existing tools</strong><span>Saved progress</span></div></article><article class="dq-feature-stat"><span class="dq-feature-stat-icon">✦</span><div><strong>Open a tool below</strong><span>Quick launch</span></div></article></section><section class="dq-feature-grid"><article class="dq-feature-card"><div class="dq-feature-card-head"><h2>Studio AI</h2><span>AI assistant</span></div><p class="dq-feature-muted">Brainstorm, ask questions and work through ideas with Studio AI.</p><a class="dq-feature-button primary" href="studio.html">Open Studio AI →</a></article><article class="dq-feature-card"><div class="dq-feature-card-head"><h2>Text to Docs</h2><span>Document creation</span></div><p class="dq-feature-muted">Turn plain text into structured editable documents.</p><a class="dq-feature-button primary" href="text-to-docs.html">Open Text to Docs →</a></article><article class="dq-feature-card"><div class="dq-feature-card-head"><h2>Docs AI</h2><span>Document tools</span></div><p class="dq-feature-muted">Summarise documents, extract key points and build study material.</p><a class="dq-feature-button primary" href="docs-gen.html">Open Docs AI →</a></article><article class="dq-feature-card"><div class="dq-feature-card-head"><h2>Image Studio</h2><span>Image generation</span></div><p class="dq-feature-muted">Create visual concepts and graphics from prompts.</p><a class="dq-feature-button primary" href="image-gen.html">Generate Image →</a></article><article class="dq-feature-card"><div class="dq-feature-card-head"><h2>Image Editor</h2><span>Image editing</span></div><p class="dq-feature-muted">Open the existing image editing workspace.</p><a class="dq-feature-button primary" href="image-editor.html">Open Editor →</a></article><article class="dq-feature-card"><div class="dq-feature-card-head"><h2>Text to Speech</h2><span>Audio creation</span></div><p class="dq-feature-muted">Convert text into speech using the existing TTS tool.</p><a class="dq-feature-button primary" href="tts.html">Create Audio →</a></article><article class="dq-feature-card"><div class="dq-feature-card-head"><h2>Design Studio</h2><span>Design workspace</span></div><p class="dq-feature-muted">Explore layouts and create visual directions.</p><a class="dq-feature-button primary" href="design-studio.html">Open Design Studio →</a></article></section><p class="dq-feature-muted dq-feature-section">History and saved-work actions are shown only where the connected tool currently stores those records. No placeholder activity or invented progress is displayed.</p></main></div></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f4f7ff">
+<title>AI Workspace — DaraQuiz AI</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/workspace-dashboard.css?v=1">
+</head>
+<body class="ws-page">
+<div class="ws-overlay" id="ws-overlay"></div>
+<aside class="ws-sidebar" id="ws-sidebar">
+  <a class="ws-brand" href="index.html"><span class="ws-brand-mark">D</span><span><strong>DaraQuiz AI</strong><small>LEARN · PRACTISE · EXCEL</small></span></a>
+  <nav class="ws-nav" aria-label="Main navigation">
+    <a href="index.html"><span>⌂</span>Dashboard</a>
+    <a href="studyhub-dashboard.html"><span>▣</span>Study Hub</a>
+    <a class="active" href="workspace.html" aria-current="page"><span>✦</span>AI Workspace</a>
+    <a href="quiz-dashboard.html"><span>▤</span>Quizzes</a>
+    <a href="library.html"><span>▥</span>Library</a>
+    <a href="my-activity.html"><span>◷</span>My Progress</a>
+    <a href="account-settings.html"><span>⚙</span>Settings</a>
+  </nav>
+  <div class="ws-sidebar-bottom">
+    <div class="ws-pro-card"><span class="ws-pro-icon">✧</span><strong>Unlock more with Pro</strong><p>Get more room to create, learn and explore.</p><a href="account-settings.html">Explore Pro <b>→</b></a></div>
+    <a class="ws-user" href="profile.html"><span class="ws-user-avatar" id="ws-user-avatar">D</span><span><strong id="ws-user-name">My Account</strong><small>View profile</small></span><b>›</b></a>
+  </div>
+</aside>
+<div class="ws-main">
+  <header class="ws-topbar">
+    <button class="ws-menu-btn" id="ws-menu-btn" type="button" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <label class="ws-search"><span>⌕</span><input id="ws-search" type="search" placeholder="Search your workspace..." aria-label="Search workspace tools"></label>
+    <div class="ws-top-actions">
+      <a class="ws-top-icon" href="notifications.html" aria-label="Notifications">♧</a>
+      <button class="ws-top-icon" id="ws-theme-btn" type="button" aria-label="Toggle theme">☾</button>
+      <a class="ws-profile-link" href="profile.html"><span class="ws-user-avatar">D</span><span>My Account</span><b>⌄</b></a>
+    </div>
+  </header>
+  <main class="ws-content">
+    <section class="ws-hero">
+      <div class="ws-hero-copy">
+        <span class="ws-eyebrow">YOUR CREATIVE SPACE</span>
+        <h1>Your Creative Workspace</h1>
+        <p>Everything you need to create, write, design and bring your ideas to life.</p>
+        <a class="ws-primary-btn" href="#ws-tools">Explore Tools <span>→</span></a>
+      </div>
+      <div class="ws-hero-art" aria-hidden="true">
+        <span class="ws-orbit ws-orbit-one"></span><span class="ws-orbit ws-orbit-two"></span>
+        <span class="ws-spark spark-one">✦</span><span class="ws-spark spark-two">✧</span>
+        <span class="ws-robot">🤖</span><span class="ws-art-chip chip-one">✦ AI</span><span class="ws-art-chip chip-two">✎ CREATE</span>
+      </div>
+    </section>
+
+    <section class="ws-stats" aria-label="Workspace overview">
+      <article class="ws-stat"><span class="ws-stat-icon blue">▦</span><div><strong>7</strong><small>AI Tools</small></div><span class="ws-stat-note">Ready to explore</span></article>
+      <article class="ws-stat"><span class="ws-stat-icon violet">⌘</span><div><strong>Tool history</strong><small>Recent activity</small></div><span class="ws-stat-note">Stored by each tool</span></article>
+      <article class="ws-stat"><span class="ws-stat-icon green">⚿</span><div><strong>API Settings</strong><small>Provider keys</small></div><a class="ws-stat-link" href="admin-ai.html">Manage keys →</a></article>
+      <article class="ws-stat"><span class="ws-stat-icon orange">✧</span><div><strong>Get started</strong><small>Your next creation</small></div><a class="ws-stat-link" href="studio.html">Open Studio →</a></article>
+    </section>
+
+    <div class="ws-section-heading" id="ws-tools"><div><span class="ws-section-kicker">CREATE SOMETHING GREAT</span><h2>Explore AI Tools</h2><p>Choose a tool and continue where your ideas take you.</p></div><span class="ws-tool-count">7 tools</span></div>
+    <div class="ws-layout">
+      <section class="ws-tools-grid" aria-label="AI tools">
+        <article class="ws-tool-card" data-search="studio ai assistant chat brainstorm questions"><div class="ws-tool-top"><span class="ws-tool-icon icon-blue">✧</span><span class="ws-tool-tag">AI ASSISTANT</span></div><h3>Studio AI</h3><p>Brainstorm, ask questions and turn your ideas into useful results.</p><a href="studio.html">Open Studio AI <span>→</span></a></article>
+        <article class="ws-tool-card" data-search="text to docs document word processor writing"><div class="ws-tool-top"><span class="ws-tool-icon icon-violet">▤</span><span class="ws-tool-tag">DOCUMENT CREATION</span></div><h3>Text to Docs</h3><p>Write, format and export polished editable documents.</p><a href="text-to-docs.html">Open Text to Docs <span>→</span></a></article>
+        <article class="ws-tool-card" data-search="docs ai document summarize extract study material"><div class="ws-tool-top"><span class="ws-tool-icon icon-cyan">▧</span><span class="ws-tool-tag">DOCUMENT TOOLS</span></div><h3>Docs AI</h3><p>Summarise documents, extract key points and build study material.</p><a href="docs-gen.html">Open Docs AI <span>→</span></a></article>
+        <article class="ws-tool-card" data-search="image studio generator create visual graphics"><div class="ws-tool-top"><span class="ws-tool-icon icon-pink">▧</span><span class="ws-tool-tag">IMAGE GENERATION</span></div><h3>Image Studio</h3><p>Create visual concepts and graphics from your text prompts.</p><a href="image-gen.html">Generate Image <span>→</span></a></article>
+        <article class="ws-tool-card" data-search="image editor edit upload image"><div class="ws-tool-top"><span class="ws-tool-icon icon-green">✎</span><span class="ws-tool-tag">IMAGE EDITING</span></div><h3>Image Editor</h3><p>Upload an image and refine it with AI-powered editing tools.</p><a href="image-editor.html">Open Image Editor <span>→</span></a></article>
+        <article class="ws-tool-card" data-search="text to speech audio voice narration"><div class="ws-tool-top"><span class="ws-tool-icon icon-orange">♫</span><span class="ws-tool-tag">AUDIO CREATION</span></div><h3>Text to Speech</h3><p>Turn written content into clear, natural-sounding speech.</p><a href="tts.html">Create Audio <span>→</span></a></article>
+        <article class="ws-tool-card ws-coming-card" data-search="design studio coming soon design layouts"><div class="ws-tool-top"><span class="ws-tool-icon icon-indigo">✥</span><span class="ws-tool-tag">COMING SOON</span></div><h3>Design Studio</h3><p>A dedicated space for layouts, visual concepts and creative design.</p><span class="ws-coming-label">Coming Soon</span></article>
+      </section>
+
+      <aside class="ws-right-column">
+        <section class="ws-side-card"><div class="ws-side-heading"><div><span class="ws-side-icon">◷</span><h2>Recent Activity</h2></div><a href="my-activity.html">View all</a></div><div class="ws-activity-empty"><span class="ws-empty-icon">◷</span><strong>Your activity lives in each tool</strong><p>Open a tool to view its saved work and history. This dashboard won't display made-up activity.</p></div></section>
+        <section class="ws-side-card"><div class="ws-side-heading"><div><span class="ws-side-icon">⚡</span><h2>Quick Actions</h2></div></div><div class="ws-quick-list"><a href="studio.html"><span class="quick-dot q-blue">✧</span><span><strong>Start a new chat</strong><small>Ask Studio AI anything</small></span><b>→</b></a><a href="text-to-docs.html"><span class="quick-dot q-violet">▤</span><span><strong>Create a document</strong><small>Start writing from scratch</small></span><b>→</b></a><a href="image-gen.html"><span class="quick-dot q-pink">▧</span><span><strong>Generate an image</strong><small>Bring an idea to life</small></span><b>→</b></a><a href="docs-gen.html"><span class="quick-dot q-cyan">▧</span><span><strong>Work with a document</strong><small>Summarise or extract content</small></span><b>→</b></a></div></section>
+      </aside>
+    </div>
+    <section class="ws-tip"><span>✦</span><div><strong>A little tip for your next big idea</strong><p>Start with a clear prompt. You can refine your result as you go.</p></div><a href="studio.html">Try Studio AI →</a></section>
+    <footer class="ws-footer">DaraQuiz AI · Learn · Practise · Excel</footer>
+  </main>
+</div>
+<script>
+(function(){
+  var sidebar=document.getElementById('ws-sidebar'), overlay=document.getElementById('ws-overlay'), menu=document.getElementById('ws-menu-btn');
+  function closeMenu(){sidebar.classList.remove('open');overlay.classList.remove('show');menu.setAttribute('aria-expanded','false');}
+  menu.addEventListener('click',function(){var open=sidebar.classList.toggle('open');overlay.classList.toggle('show',open);menu.setAttribute('aria-expanded',String(open));});
+  overlay.addEventListener('click',closeMenu);
+  sidebar.querySelectorAll('a').forEach(function(a){a.addEventListener('click',closeMenu);});
+  document.getElementById('ws-search').addEventListener('input',function(){
+    var q=this.value.trim().toLowerCase();
+    document.querySelectorAll('.ws-tool-card').forEach(function(card){card.hidden=q!==''&&!(card.innerText+' '+(card.dataset.search||'')).toLowerCase().includes(q);});
+  });
+  document.getElementById('ws-theme-btn').addEventListener('click',function(){
+    document.body.classList.toggle('ws-dark');
+    this.textContent=document.body.classList.contains('ws-dark')?'☀':'☾';
+    this.setAttribute('aria-label',document.body.classList.contains('ws-dark')?'Switch to light theme':'Switch to dark theme');
+  });
+})();
+</script>
+</body>
+</html>
