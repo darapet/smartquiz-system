@@ -71,3 +71,76 @@
 @media(max-width:1250px){.ws-stat{padding:12px}.ws-stat-note,.ws-stat-link{font-size:8.5px}}
 @media(max-width:700px){.ws-hero{min-height:188px}.ws-stat{min-height:84px}.ws-stat-note,.ws-stat-link{display:block}}
 @media(max-width:480px){.ws-content{padding-top:13px}.ws-hero{min-height:174px;padding:19px 17px}.ws-hero h1{line-height:1.2}.ws-robot{width:76px;height:76px;border-radius:22px;font-size:39px}.ws-stats{gap:8px}.ws-stat{min-height:79px;padding:10px}.ws-stat strong{font-size:12px}.ws-stat small{font-size:9px}.ws-stat-note,.ws-stat-link{display:none}.ws-tool-card{min-height:170px;padding:11px}.ws-tool-card p{line-height:1.55}.ws-side-card{padding:13px}.ws-activity-empty{min-height:150px}}
+
+/* Workspace dashboard refinement — visual-only, preserving the approved layout. */
+.ws-page{font-feature-settings:"cv11","ss01";-webkit-font-smoothing:antialiased}
+.ws-content{width:100%;max-width:1540px;padding-inline:clamp(18px,2.25vw,34px)}
+.ws-sidebar{box-shadow:4px 0 18px #142b5205}
+.ws-brand-mark{border-radius:13px}
+.ws-nav a{letter-spacing:-.12px}
+.ws-topbar{box-shadow:0 2px 12px #172b4d05}
+.ws-top-icon{transition:background .18s,border-color .18s,color .18s,transform .18s}
+.ws-top-icon:hover{background:#f0f5ff;border-color:#d6e3ff;color:#1f5fd9;transform:translateY(-1px)}
+.ws-hero{isolation:isolate;background:linear-gradient(112deg,#174fb9 0%,#2368e5 55%,#3e7ff0 100%)}
+.ws-hero:after{content:"";position:absolute;z-index:-1;width:360px;height:360px;right:8%;top:-230px;border-radius:50%;background:#ffffff0d;box-shadow:0 0 0 38px #ffffff08,0 0 0 78px #ffffff05}
+.ws-hero-art{right:7%;pointer-events:none}
+.ws-orbit{border-color:#ffffff45}
+.ws-robot{background:linear-gradient(145deg,#ffffffed,#dce8ffcc);border:1px solid #ffffffa8}
+.ws-stats{align-items:stretch}
+.ws-stat{border-radius:15px;transition:border-color .18s,box-shadow .18s,transform .18s}
+.ws-stat:hover{border-color:#d5e2fb;box-shadow:0 7px 18px #1d32600c;transform:translateY(-1px)}
+.ws-stat strong{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ws-stat-note,.ws-stat-link{white-space:nowrap}
+.ws-tool-count{white-space:nowrap}
+.ws-tool-card{position:relative;overflow:hidden}
+.ws-tool-card:before{content:"";position:absolute;inset:0 0 auto;height:2px;background:linear-gradient(90deg,#2464e8,#7aa7ff);opacity:0;transition:opacity .18s}
+.ws-tool-card:hover:before{opacity:1}
+.ws-tool-card h3{line-height:1.35}
+.ws-tool-card p{color:#697590}
+.ws-tool-card>a{min-height:22px}
+.ws-tool-card>a:hover{text-decoration:underline;text-underline-offset:3px}
+.ws-coming-card{background:linear-gradient(145deg,#fff,#f9faff);border-style:dashed}
+.ws-coming-card:before{display:none}
+.ws-side-card{overflow:hidden}
+.ws-side-heading>a:hover,.ws-tip>a:hover{text-decoration:underline;text-underline-offset:3px}
+.ws-activity-empty{border-radius:12px;background:linear-gradient(180deg,#fbfcff,#fff)}
+.ws-empty-icon{border:1px solid #e2ebff}
+.ws-quick-list>a{border-radius:10px;padding-inline:7px}
+.ws-quick-list>a:hover{background:#f5f8ff}
+.ws-quick-list>a>b{font-weight:500}
+.ws-tip{background:linear-gradient(100deg,#edf3ff,#f5f8ff);box-shadow:0 2px 8px #1d326006}
+.ws-footer{font-size:9.5px}
+.ws-dark .ws-tool-card p{color:#a7b2ca}
+.ws-dark .ws-activity-empty{background:#1b2843}
+.ws-dark .ws-quick-list>a:hover{background:#24324f}
+.ws-dark .ws-tip{background:#202d49}
+@media(min-width:1450px){
+ .ws-layout{grid-template-columns:minmax(0,1fr) 300px;gap:18px}
+ .ws-tools-grid{gap:14px}
+ .ws-tool-card{min-height:180px;padding:17px}
+ .ws-side-card{padding:17px}
+}
+@media(max-width:1100px){
+ .ws-content{padding-inline:20px}
+ .ws-layout{grid-template-columns:minmax(0,1fr) 250px;gap:13px}
+ .ws-tools-grid{gap:10px}
+ .ws-tool-card{padding:13px}
+}
+@media(max-width:900px){
+ .ws-hero-art{right:3%}
+ .ws-content{padding-inline:18px}
+}
+@media(max-width:700px){
+ .ws-hero-art{right:-20px}
+ .ws-hero-copy{max-width:70%}
+ .ws-right-column{gap:11px}
+ .ws-tool-card{min-height:172px}
+}
+@media(max-width:480px){
+ .ws-hero-copy{max-width:78%}
+ .ws-hero-art{right:-105px}
+ .ws-hero:after{right:-40%;top:-250px}
+ .ws-tool-card{min-height:168px}
+ .ws-tool-card p{min-height:45px}
+ .ws-tip{gap:10px}
+}
