@@ -26,15 +26,38 @@
   function pct(a){return Number(a&&a.total)>0?Math.round((Number(a.score)||0)/Number(a.total)*100):0;}
   function call(action,data){
     return new Promise(function(resolve,reject){
-      var done=false;
-      function send(){if(done)return;done=true;if(!window.aqsAjax){reject(new Error('Quiz connection is unavailable'));return;}
-        window.aqsAjax(Object.assign({action:action},data||{}),function(r){
-          if(r&&r.success===false){reject(new Error(r.data||'Quiz request failed'));return;}
-          resolve(r&&r.data!==undefined?r.data:r);
-        },reject);
+      var settled=false,sent=false,timer;
+      function finish(error,value){
+        if(settled)return;
+        settled=true;
+        if(timer)clearTimeout(timer);
+        if(error)reject(error);else resolve(value);
       }
-      if(window.aqsAjax)send();else document.addEventListener('aqs:firebase:ready',send,{once:true});
-      setTimeout(function(){if(!done){done=true;reject(new Error('Quiz records took too long to load'));}},12000);
+      function send(){
+        if(settled||sent)return;
+        if(typeof window.aqsAjax!=='function'){
+          finish(new Error('Quiz connection is unavailable'));
+          return;
+        }
+        sent=true;
+        try{
+          window.aqsAjax(Object.assign({action:action},data||{}),function(r){
+            if(r&&r.success===false){
+              var message=typeof r.data==='string'?r.data:(r.data&&r.data.message)||'Quiz request failed';
+              finish(new Error(message));
+              return;
+            }
+            finish(null,r&&r.data!==undefined?r.data:r);
+          },function(error){
+            finish(error instanceof Error?error:new Error(String(error||'Quiz request failed')));
+          });
+        }catch(error){finish(error instanceof Error?error:new Error(String(error)));}
+      }
+      timer=setTimeout(function(){
+        finish(new Error('Quiz records took too long to load'));
+      },12000);
+      if(typeof window.aqsAjax==='function')send();
+      else document.addEventListener('aqs:firebase:ready',send,{once:true});
     });
   }
   function events(){
