@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - 'js/aqs-study-plan.js'
+      - 'js/aqs-studyhub-dashboard-tracker.js'
       - 'daraquiz-mobile/www/js/aqs-study-plan.js'
       - 'studyhub-guided-dashboard.html'
       - 'daraquiz-mobile/www/studyhub-guided-dashboard.html'
@@ -17,6 +18,7 @@ on:
   pull_request:
     paths:
       - 'js/aqs-study-plan.js'
+      - 'js/aqs-studyhub-dashboard-tracker.js'
       - 'daraquiz-mobile/www/js/aqs-study-plan.js'
       - 'studyhub-guided-dashboard.html'
       - 'daraquiz-mobile/www/studyhub-guided-dashboard.html'
@@ -38,6 +40,7 @@ jobs:
       - name: Check JavaScript syntax
         run: |
           node --check js/aqs-study-plan.js
+          node --check js/aqs-studyhub-dashboard-tracker.js
           node --check daraquiz-mobile/www/js/aqs-study-plan.js
           node --input-type=module --check < js/aqs-firebase.js
           node --input-type=module --check < daraquiz-mobile/www/js/aqs-firebase.js
